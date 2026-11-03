@@ -80,7 +80,19 @@ export default function Projects({ projects, onOpenModal }) {
                       ))}
                     </div>
 
-                    <div className="flex items-center gap-3 shrink-0">
+                    <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs font-mono font-medium px-3.5 py-2 rounded-md bg-emerald-600 text-white hover:bg-emerald-700 transition-colors inline-flex items-center gap-1 shadow-2xs"
+                        >
+                          <span>Live Demo</span>
+                          <span className="text-[10px]">↗</span>
+                        </a>
+                      )}
+
                       <button
                         type="button"
                         onClick={() => onOpenModal(project, 0)}

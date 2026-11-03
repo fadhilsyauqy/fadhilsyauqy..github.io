@@ -1,8 +1,6 @@
 import React from 'react';
 
 export default function Skills({ skillsMatrix }) {
-  const totalSkills = skillsMatrix.reduce((acc, curr) => acc + curr.skills.length, 0);
-
   return (
     <section id="skills" className="py-20 sm:py-24 border-b border-slate-200/80">
       <div className="max-w-5xl mx-auto px-6">
@@ -20,42 +18,39 @@ export default function Skills({ skillsMatrix }) {
           Teknologi dan perangkat yang saya pelajari selama perkuliahan Teknik Informatika dan saya terapkan dalam proyek akademik maupun magang.
         </p>
 
-        {/* Unified Structured Panel - Clean, balanced, no uneven empty spaces */}
-        <div className="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-2xs divide-y divide-slate-100">
+        {/* Structured Grid - 4 balanced cards with aligned rows */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {skillsMatrix.map((group) => (
             <div
               key={group.category}
-              className="py-6 first:pt-0 last:pb-0 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start md:items-center"
+              className="bg-white border border-slate-200/90 rounded-2xl p-5 shadow-2xs hover:border-slate-300 hover:shadow-xs transition-all flex flex-col justify-between"
             >
-              {/* Category Info */}
-              <div className="md:col-span-4">
-                <h3 className="text-sm font-semibold text-slate-900 tracking-tight">
-                  {group.category}
-                </h3>
-                <p className="text-xs text-slate-500 mt-1 leading-relaxed">
-                  {group.description}
-                </p>
-              </div>
-
-              {/* Skill Badges */}
-              <div className="md:col-span-8 flex flex-wrap gap-2 sm:gap-2.5">
-                {group.skills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="text-xs font-mono bg-slate-50 text-slate-800 border border-slate-200/90 px-3 py-1.5 rounded-lg hover:bg-white hover:border-slate-400 hover:shadow-2xs transition-all"
-                  >
-                    {skill}
+              <div>
+                {/* Card Header */}
+                <div className="flex items-start justify-between pb-3.5 mb-4 border-b border-slate-100 min-h-[44px]">
+                  <h3 className="text-xs font-mono font-bold text-slate-900 uppercase tracking-wider leading-snug">
+                    {group.category}
+                  </h3>
+                  <span className="text-[10px] font-mono text-slate-400 bg-slate-50 px-2 py-0.5 rounded border border-slate-200/60 shrink-0 ml-2">
+                    {group.skills.length}
                   </span>
-                ))}
+                </div>
+
+                {/* Structured Skill Rows */}
+                <div className="space-y-2">
+                  {group.skills.map((skill) => (
+                    <div
+                      key={skill}
+                      className="group/item flex items-center justify-between px-3.5 py-2.5 rounded-lg bg-slate-50/70 border border-slate-200/70 hover:bg-white hover:border-slate-300 hover:shadow-2xs transition-all text-xs font-mono text-slate-800"
+                    >
+                      <span className="font-medium text-[11px] sm:text-xs leading-snug">{skill}</span>
+                      <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-slate-500 transition-colors shrink-0 ml-2" />
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           ))}
-
-          {/* Bottom Summary Bar */}
-          <div className="pt-6 mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-mono text-slate-400">
-            <span>Fondasi komputasi & perangkat lunak dari kurikulum Teknik Informatika ITERA.</span>
-            <span className="text-slate-500">{skillsMatrix.length} Kategori • {totalSkills} Teknologi</span>
-          </div>
         </div>
       </div>
     </section>

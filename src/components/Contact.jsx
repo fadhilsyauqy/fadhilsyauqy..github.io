@@ -14,7 +14,7 @@ export default function Contact({ profile }) {
     }
   };
 
-  const prefilledSubject = encodeURIComponent("Peluang Kerja Software Engineer - [Nama Perusahaan]");
+  const prefilledSubject = encodeURIComponent("Peluang Kerja Full-Stack / QA / Software Engineer - [Nama Perusahaan]");
   const mailtoUrl = `mailto:${profile.contact.email}?subject=${prefilledSubject}`;
 
   return (
@@ -38,7 +38,7 @@ export default function Contact({ profile }) {
             Mari Terhubung untuk Peluang Karir
           </h2>
           <p className="mt-3 text-slate-600 text-base leading-relaxed">
-            Saya sedang aktif mencari peluang kerja dan siap bergabung ke dalam tim engineering Anda. Terbuka untuk posisi <strong>Software Engineer</strong>, <strong>Full-Stack Developer</strong>, maupun <strong>Backend Engineer</strong>.
+            Saya sedang aktif mencari peluang kerja dan siap bergabung ke dalam tim engineering Anda. Terbuka untuk posisi <strong>Full-Stack Developer</strong>, <strong>Quality Assurance (QA) Engineer</strong>, maupun <strong>Backend Engineer</strong>.
           </p>
         </div>
 
@@ -51,7 +51,7 @@ export default function Contact({ profile }) {
                 PERAN YANG DIINCAR
               </span>
               <span className="text-slate-900 font-semibold font-sans text-xs block">
-                Software Engineer, Full-Stack, Backend
+                Full-Stack, QA Engineer, Backend
               </span>
             </div>
 

@@ -59,10 +59,10 @@ export default function About({ profile }) {
                     FOKUS SISTEM
                   </span>
                   <span className="font-semibold text-slate-900 block">
-                    Full-Stack & DB
+                    Full-Stack & QA
                   </span>
                   <span className="text-slate-500 text-[11px] mt-0.5 block">
-                    Node.js, PostgreSQL, Cloud
+                    Next.js, Laravel, QA Testing
                   </span>
                 </div>
               </div>

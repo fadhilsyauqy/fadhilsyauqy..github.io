@@ -21,14 +21,14 @@ export default function Hero({ profile, onNavigateToCV }) {
           Rahmat Fadhil Syauqy
         </h1>
         <p className="text-xl sm:text-2xl text-slate-600 font-normal tracking-tight mt-3">
-          Software & Data Engineer
+          {profile.role}
         </p>
 
         {/* Narrative introduction */}
         <p className="mt-6 text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed font-normal">
-          Lulusan Teknik Informatika dari Institut Teknologi Sumatera (ITERA). Berfokus pada perancangan
-          aplikasi web full-stack yang tangguh, pemodelan basis data relasional (PostgreSQL & MySQL),
-          serta visualisasi data yang informatif.
+          Lulusan Teknik Informatika dari Institut Teknologi Sumatera (ITERA). Berfokus pada pengembangan
+          aplikasi web Full-Stack yang tangguh, penjaminan mutu perangkat lunak (Quality Assurance) melalui
+          automated testing terstruktur, serta pemodelan basis data relasional (PostgreSQL & MySQL) yang andal dan aman.
         </p>
 
         {/* Action Row - Streamlined, 2 focused actions, no icon clutter */}

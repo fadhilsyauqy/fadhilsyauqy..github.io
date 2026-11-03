@@ -233,10 +233,21 @@ export default function CVPage({ cv, profile, onBack }) {
                     className="p-4 rounded-xl bg-slate-50/70 border border-slate-200/80 print-break-inside-avoid"
                   >
                     <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-1.5">
-                      <div className="flex items-center gap-3">
+                      <div className="flex flex-wrap items-center gap-3">
                         <h3 className="text-base font-semibold text-slate-900">
                           {proj.name}
                         </h3>
+                        {proj.liveUrl && (
+                          <a
+                            href={proj.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-emerald-700 hover:text-emerald-900 text-xs font-mono font-medium transition-colors print-hidden"
+                            title="Buka Website Langsung"
+                          >
+                            Live Demo ↗
+                          </a>
+                        )}
                         {proj.github && (
                           <a
                             href={proj.github}

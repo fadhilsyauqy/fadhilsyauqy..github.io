@@ -1,6 +1,6 @@
 # Portfolio - Rahmat Fadhil Syauqy
 
-Portofolio profesional Rahmat Fadhil Syauqy — Software & Data Engineer. Dibangun menggunakan modern stack **React.js**, **Express.js (Backend)**, **Vite**, dan **Tailwind CSS**.
+Portofolio profesional Rahmat Fadhil Syauqy — Full-Stack & Quality Assurance Engineer. Dibangun menggunakan modern stack **React.js**, **Express.js (Backend)**, **Vite**, dan **Tailwind CSS**.
 
 ---
 

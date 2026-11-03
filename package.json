@@ -1,7 +1,7 @@
 {
   "name": "portofolio",
   "version": "1.0.0",
-  "description": "Portfolio of Rahmat Fadhil Syauqy - Software & Data Engineer",
+  "description": "Portfolio of Rahmat Fadhil Syauqy - Full-Stack & Quality Assurance Engineer",
   "type": "module",
   "scripts": {
     "dev": "vite",

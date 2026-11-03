@@ -85,6 +85,20 @@ export default function ProjectModal({ project, initialIndex = 0, onClose }) {
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kunjungi situs langsung"
+              className="p-2 sm:px-2.5 sm:py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-mono transition-colors flex items-center gap-1.5 shadow-2xs"
+              title="Kunjungi Live Demo"
+            >
+              <span className="hidden sm:inline">Live Demo</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          )}
+
           {project.github && (
             <a
               href={project.github}
